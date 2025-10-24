@@ -1,11 +1,8 @@
 
 <?php
-
 session_start();
-
 // Définir la page de traitement
 $action_page = 'traitement_creation_cours.php'; 
-
 // Récupérer un éventuel message de succès ou d'erreur depuis l'URL
 $message_status = '';
 if (isset($_GET['status'])) {
